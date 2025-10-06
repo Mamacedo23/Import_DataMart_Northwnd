@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Load_Northwnd", "Load_Northwnd\Load_Northwnd.dtproj", "{8EDCCFAF-3A83-4200-889F-FA8B08E1CFB4}"
+EndProject
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Stage_Northwnd", "Stage_Northwnd\Stage_Northwnd.dtproj", "{5A5BCABD-9DE2-71E4-83A5-FAB9DC244369}"
+EndProject
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Datamart_Northwnd", "Datamart_Northwnd\Datamart_Northwnd.dtproj", "{7C1DD6BC-F196-41CC-A892-92C14306FE41}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EDCCFAF-3A83-4200-889F-FA8B08E1CFB4}.Development|Default.ActiveCfg = Development
+		{8EDCCFAF-3A83-4200-889F-FA8B08E1CFB4}.Development|Default.Build.0 = Development
+		{5A5BCABD-9DE2-71E4-83A5-FAB9DC244369}.Development|Default.ActiveCfg = Development
+		{5A5BCABD-9DE2-71E4-83A5-FAB9DC244369}.Development|Default.Build.0 = Development
+		{7C1DD6BC-F196-41CC-A892-92C14306FE41}.Development|Default.ActiveCfg = Development
+		{7C1DD6BC-F196-41CC-A892-92C14306FE41}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5FA79D5E-8482-4703-A6B4-081C87D51B94}
+	EndGlobalSection
+EndGlobal
